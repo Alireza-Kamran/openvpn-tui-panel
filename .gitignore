@@ -1,0 +1,16 @@
+# Never commit PKI material or per-user data
+*.key
+*.crt
+*.pem
+*.ovpn
+ta.key
+dh*.pem
+easy-rsa/
+pki/
+
+# Runtime state / accounts / logs
+gaming-users/
+vpn-clients/
+ipp-*.txt
+*.log
+*-status.log
