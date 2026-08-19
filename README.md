@@ -224,13 +224,3 @@ systemctl enable --now openvpn@gaming
 - کلیدها و پوشه `gaming-users/` را هرگز در مخزن عمومی قرار ندهید.
 
 </div>
-
----
-
-<div align="center"><sub>
-
-**More by me** · [lbmgr](https://github.com/Alireza-Kamran/lbmgr) · [getsignalz](https://github.com/Alireza-Kamran/getsignalz) · [openvpn-tui-panel](https://github.com/Alireza-Kamran/openvpn-tui-panel)
-
-Built by [Alireza-Kamran](https://github.com/Alireza-Kamran) · 📍 Iran
-
-</sub></div>
